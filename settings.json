@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "AIEmpire.aternos.me",
+    "port": 55555,
     "version": "",
     "try-creative": false
   },
